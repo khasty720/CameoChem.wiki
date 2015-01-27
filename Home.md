@@ -11,3 +11,7 @@ Stripe Checkout:
 
 https://stripe.com/docs/checkout/guides/rails
 
+State Drop Down:
+
+http://stackoverflow.com/questions/6400010/rails-select-drop-down-for-states
+
