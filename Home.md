@@ -23,3 +23,8 @@ Bootstrap-sass Ref:
 
 https://www.google.com/search?q=bootstrap-sass+tutorial&oq=bootstrap-sass+tutorial&aqs=chrome..69i57.6895j0j4&sourceid=chrome&ie=UTF-8
 
+
+Many to Many/ Nested Form:
+
+http://www.createdbypete.com/articles/working-with-nested-forms-and-a-many-to-many-association-in-rails-4/
+
