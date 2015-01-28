@@ -19,3 +19,7 @@ Bootstrap Helpers:
 
 http://stackoverflow.com/questions/18840947/how-to-get-class-form-control-in-input-fields-by-default-rails-form-helper
 
+Bootstrap-sass Ref:
+
+https://www.google.com/search?q=bootstrap-sass+tutorial&oq=bootstrap-sass+tutorial&aqs=chrome..69i57.6895j0j4&sourceid=chrome&ie=UTF-8
+
