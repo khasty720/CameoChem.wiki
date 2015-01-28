@@ -28,3 +28,4 @@ Many to Many/ Nested Form:
 
 http://www.createdbypete.com/articles/working-with-nested-forms-and-a-many-to-many-association-in-rails-4/
 
+http://stackoverflow.com/questions/21321616/creating-nested-models-in-rails-through-an-other-model
