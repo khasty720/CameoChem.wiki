@@ -15,3 +15,7 @@ State Drop Down:
 
 http://stackoverflow.com/questions/6400010/rails-select-drop-down-for-states
 
+Bootstrap Helpers: 
+
+http://stackoverflow.com/questions/18840947/how-to-get-class-form-control-in-input-fields-by-default-rails-form-helper
+
